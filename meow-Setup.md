@@ -1,7 +1,7 @@
-In the meow folder on your local machine:<br/>
+In the meow folder on your local machine and add the following line:<br/>
 $ vim .env<br/>
+SLACK_ENDPOINT=[slack endpoint]<br/>
 
-add: SLACK_ENDPOINT=[slack endpoint]<br/>
 join #meow-test-notif on Slack<br/>
 
 > localhost:5000/admin/<br/>
