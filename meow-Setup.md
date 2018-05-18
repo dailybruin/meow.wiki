@@ -8,6 +8,7 @@ join #meow-test-notif on Slack<br/>
 > Go to: Sections<br/>
 > ADD SECTION +<br/>
 > Name: [name of section]<br/>
+> Facebook account handle: DB Test<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
