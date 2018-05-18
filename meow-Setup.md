@@ -35,7 +35,7 @@ join #meow-test-notif on Slack<br/>
 
 > localhost:5000/admin/<br/>
 > Go to: Meow settings<br/>
-> Go to: fb_app_key<br/>
+> Go to: fb_app_id<br/>
 > Setting value: [fb key]<br/>
 > SAVE<br/>
 
