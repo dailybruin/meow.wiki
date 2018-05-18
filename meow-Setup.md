@@ -5,13 +5,13 @@ SLACK_ENDPOINT=[slack endpoint]<br/>
 join #meow-test-notif on Slack<br/>
 
 > localhost:5000/admin/<br/>
-> Sections<br/>
+> Go to: Sections<br/>
 > ADD SECTION +<br/>
 > Name: [name of section]<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
-> Periodic tasks<br/>
+> Go to: Periodic tasks<br/>
 > ADD PERIODIC TASK +<br/>
 > Name: [name of task]<br/>
 > Task: sendpost<br/>
@@ -22,45 +22,45 @@ join #meow-test-notif on Slack<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
-> Meow settings<br/>
-> site_url<br/>
+> Go to: Meow settings<br/>
+> Go to: site_url<br/>
 > Setting value: http://localhost:5000<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
-> Meow settings<br/>
-> fb_app_secret<br/>
+> Go to: Meow settings<br/>
+> Go to: fb_app_secret<br/>
 > Setting value: [fb secret]<br/>
 > SAVE <br/>
 
 > localhost:5000/admin/<br/>
-> Meow settings<br/>
-> fb_app_key<br/>
+> Go to: Meow settings<br/>
+> Go to: fb_app_key<br/>
 > Setting value: [fb key]<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
-> Meow settings<br/>
-> twitter_consumer_secret<br/>
+> Go to: Meow settings<br/>
+> Go to: twitter_consumer_secret<br/>
 > Setting value: [twitter secret]<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
-> Meow settings<br/>
-> twitter_consumer_key<br/>
+> Go to: Meow settings<br/>
+> Go to: twitter_consumer_key<br/>
 > Setting value: [twitter key]<br/>
 > SAVE<br/>
 
 > localhost:5000/manage/<br/>
-> Twitter/Facebook accounts<br/>
-> Connect with Facebook<br/>
+> Go to: Twitter/Facebook accounts<br/>
+> Click: Connect with Facebook<br/>
 > Press ok to everything<br/>
 > Choose the section you made above<br/>
 > Choose the DB Test page<br/>
 
 > localhost:5000/manage/<br/>
-> Twitter/Facebook accounts<br/>
-> Connect with Twitter<br/>
-> Authorize app<br/>
+> Go to: Twitter/Facebook accounts<br/>
+> Click: Connect with Twitter<br/>
+> Click: Authorize app<br/>
 > Choose the section you made above<br/>
 ***If you are logged into your personal Twitter account, posts that send to Twitter will send to that account.
