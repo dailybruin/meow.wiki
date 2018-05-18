@@ -1,4 +1,4 @@
-In the meow folder on your local machine and add the following line:<br/>
+In the meow folder on your local machine add the following line:<br/>
 $ vim .env<br/>
 SLACK_ENDPOINT=[slack endpoint]<br/>
 
