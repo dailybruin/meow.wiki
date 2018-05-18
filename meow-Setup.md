@@ -9,7 +9,7 @@ join #meow-test-notif on Slack<br/>
 > ADD SECTION +<br/>
 > Name: [name of section]<br/>
 > Facebook account handle: DB Test<br/>
-> Facebook page id: 1734367910191247<br/>
+> Facebook page id: [Go to the DB Test page and get it from the URL (You should be an admin)]<br/>
 > SAVE<br/>
 
 > localhost:5000/admin/<br/>
