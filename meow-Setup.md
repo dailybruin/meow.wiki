@@ -18,6 +18,7 @@ join #meow-test-notif on Slack<br/>
 > press “+” next to “Interval”<br/>
 > Every: [int]<br/>
 > Period: [select one]<br/>
+> (Ensure that "enabled" is checked!)
 > SAVE<br/>
 > SAVE<br/>
 
