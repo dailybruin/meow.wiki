@@ -14,7 +14,7 @@ join #meow-test-notif on Slack<br/>
 > Go to: Periodic tasks<br/>
 > ADD PERIODIC TASK +<br/>
 > Name: [name of task]<br/>
-> Task: sendpost<br/>
+> Task (registered): sendpost<br/>
 > press “+” next to “Interval”<br/>
 > Every: [int]<br/>
 > Period: [select one]<br/>
